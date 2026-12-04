@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/**
+.text-reveal-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(100%);
+  animation: textReveal 0.8s ease forwards;
+}
+
+@keyframes textReveal {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+*/
+
+.wave-heading {
+  font-family: "Oswald", sans-serif;
+  font-size: 54px;
+  font-weight: 550;
+  text-transform: uppercase;
+
+  filter: url(#text-wave);
+
+  line-height: 1.3;
+}
+
+.wave-heading span {
+  display: inline;
+}
+
+.wave-icon {
+  filter: url(#text-wave);
+}
+
+.wave-main {
+  filter: url(#text-wave);
+}
+
